@@ -20,6 +20,7 @@ public class Folder
     public string Name { get; set; }
 
     public string Path { get; set; }
+    public string PhysicalPath { get; set; }
 
     public DateTimeOffset? DeletedOn { get; set; }
 
