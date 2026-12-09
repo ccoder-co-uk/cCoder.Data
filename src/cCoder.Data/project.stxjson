@@ -5168,6 +5168,10 @@
           "Type": "System.String"
         },
         {
+          "Name": "PhysicalPath",
+          "Type": "System.String"
+        },
+        {
           "Name": "Roles",
           "Type": "System.Collections.Generic.ICollection\u003CcCoder.Data.Models.Security.FolderRole\u003E"
         },
